@@ -4,6 +4,8 @@ This repository uses the Lean 4 proof assistant. It proves four facts
 about redstone repeater chains. Entity-ID based wireless redstone
 depends on these facts.
 
+For EID releated discussions, visit https://discord.gg/7c8Z5GNKx8.
+
 ## Read this first: what a chain is
 
 You do not need to know redstone to read this section.
